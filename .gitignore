@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+
+# Local env
+.env
+
+# SQLite DB file created at runtime
+totally_not_my_privateKeys.db
